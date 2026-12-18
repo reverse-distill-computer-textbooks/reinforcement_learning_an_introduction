@@ -1,0 +1,54 @@
+[
+  {
+    "title": "Start here",
+    "file": "docs/start.md"
+  },
+  {
+    "title": "1. Learning by acting",
+    "file": "docs/01.md"
+  },
+  {
+    "title": "2. Choosing with partial feedback",
+    "file": "docs/02.md"
+  },
+  {
+    "title": "3. Representing sequential decisions",
+    "file": "docs/03.md"
+  },
+  {
+    "title": "4. Planning with a known transition model",
+    "file": "docs/04.md"
+  },
+  {
+    "title": "5. Learning from finished trajectories",
+    "file": "docs/05.md"
+  },
+  {
+    "title": "6. Updating from one transition at a time",
+    "file": "docs/06.md"
+  },
+  {
+    "title": "7. Assigning credit across transitions",
+    "file": "docs/07.md"
+  },
+  {
+    "title": "8. Sharing predictions across states",
+    "file": "docs/08.md"
+  },
+  {
+    "title": "9. Learning from real and imagined transitions",
+    "file": "docs/09.md"
+  },
+  {
+    "title": "10. Choosing among learning architectures",
+    "file": "docs/10.md"
+  },
+  {
+    "title": "11. Looking inside successful applications",
+    "file": "docs/11.md"
+  },
+  {
+    "title": "Sources and edition",
+    "file": "docs/references.md"
+  }
+]

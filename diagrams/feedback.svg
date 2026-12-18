@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="168" viewBox="0 0 640 168" role="img" aria-label="Policy sends an action to the environment; environment sends reward and successor state back">
+<rect width="640" height="168" rx="16" fill="#eff6ff"/><g fill="#dbeafe" stroke="#1e40af"><rect x="25" y="53" width="152" height="65" rx="8"/><rect x="463" y="53" width="152" height="65" rx="8"/></g>
+<path fill="none" stroke="#1e40af" stroke-width="2" d="M177 63H458m-10-5 10 5-10 5M463 108H182m10-5-10 5 10 5"/><g font-family="sans-serif" text-anchor="middle" fill="#172554" font-size="17"><text x="101" y="91">Policy</text><text x="539" y="91">Environment</text><text x="320" y="48">Action</text><text x="320" y="136">Reward + next observation</text></g></svg>

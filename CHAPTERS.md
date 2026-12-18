@@ -1,0 +1,15 @@
+# Chapter index
+
+- [Start here](docs/start.md)
+- [1. Learning by acting](docs/01.md)
+- [2. Choosing with partial feedback](docs/02.md)
+- [3. Representing sequential decisions](docs/03.md)
+- [4. Planning with a known transition model](docs/04.md)
+- [5. Learning from finished trajectories](docs/05.md)
+- [6. Updating from one transition at a time](docs/06.md)
+- [7. Assigning credit across transitions](docs/07.md)
+- [8. Sharing predictions across states](docs/08.md)
+- [9. Learning from real and imagined transitions](docs/09.md)
+- [10. Choosing among learning architectures](docs/10.md)
+- [11. Looking inside successful applications](docs/11.md)
+- [Sources and edition](docs/references.md)
